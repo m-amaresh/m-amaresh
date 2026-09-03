@@ -2,9 +2,9 @@
 
 # Amaresh Mohapatra
 
-### Senior Platform Engineer · SRE · DevOps · Bengaluru, India
+### Cloud and Platform Architect · Bengaluru, India
 
-8+ years designing cloud infrastructure that feels inevitable in production.  
+9+ years designing cloud infrastructure that feels inevitable in production.  
 I build the platforms, delivery paths, and operational guardrails that let engineering teams  
 ship fast without creating chaos — across Azure, GCP, AWS, and Kubernetes at enterprise scale.
 

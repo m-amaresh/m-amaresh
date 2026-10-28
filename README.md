@@ -20,7 +20,7 @@ ship fast without creating chaos — across Azure, GCP, AWS, and Kubernetes at e
 &nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="48" height="48" title="GCP"/>
 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" title="AWS"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/refs/tags/v2.18.0/icons/amazonwebservices/amazonwebservices-original.svg" width="48" height="48" title="AWS"/>
 &nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="48" height="48" title="Kubernetes"/>
 &nbsp;&nbsp;&nbsp;
